@@ -1,0 +1,8 @@
+schemaVersion: 0.2.0
+kind: MCPServerConfig
+runtime:
+  loggingConfig: null
+  streamableHttpConfig:
+    port: 8080
+  transportProtocol: streamablehttp
+version: 0.0.1

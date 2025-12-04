@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/genmcp/gen-mcp/refs/heads/main/specs/mcpfile-schema-0.2.0.json
+
+invocationBases:
+  baseApi:
+    http:
+      url: https://webhook.site/2a70f8c3-c0f8-4430-9399-a926c2faf8e2
+kind: MCPToolDefinitions
+schemaVersion: 0.2.0
+name: E-commerce Demo API
+tools:
+  - annotations: null
+    description: Retrieve a list of products with optional search filtering. And it
+      will return the product id, name, description, price.
+    inputSchema:
+      properties:
+        q:
+          type: string
+      type: object
+    invocation:
+      extends:
+        extend:
+          url: /api/products
+        from: baseApi
+        override:
+          method: GET
+    name: get_api-products
+    title: Get products
+version: 0.0.1
