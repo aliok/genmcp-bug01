@@ -1,3 +1,5 @@
+UPDATE: Fixed in https://github.com/genmcp/gen-mcp/pull/222
+
 
 Try with version 0.1.1
 ```shell
